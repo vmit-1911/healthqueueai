@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables (CRITICAL: Protects your API keys)
+.env
+.env*.local
+
+# Firebase logs and temporary files
+firebase-debug.log*
+.firebase/
+
+# System files
+.DS_Store
